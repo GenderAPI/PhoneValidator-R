@@ -1,0 +1,21 @@
+Package: PhoneValidator
+Type: Package
+Language: en-US
+Title: Client for 'GenderAPI.io' Phone Number Validation API
+Version: 1.0.0
+Authors@R: c(
+    person(given = "Onur", family = "Ozturk", email = "onurozturk1980@gmail.com", role = c("aut", "cre"))
+    )
+Description: Provides an interface to the 'GenderAPI.io' Phone Number Validation & Formatter API (<https://www.genderapi.io>) for validating international phone numbers, detecting number type (mobile, landline, VoIP), retrieving region and country metadata, and formatting numbers to E.164 or national format. Designed to simplify integration into R workflows for data validation, CRM data cleaning, and analytics tasks. Full documentation is available at <https://www.genderapi.io/docs-phone-validation-formatter-api>.
+License: MIT + file LICENSE
+URL: https://github.com/GenderAPI/PhoneValidator-R
+BugReports: https://github.com/GenderAPI/PhoneValidator-R/issues
+Imports:
+    httr,
+    jsonlite
+Depends: R (>= 3.5.0)
+Encoding: UTF-8
+LazyData: true
+Suggests:
+    testthat
+RoxygenNote: 7.3.2
